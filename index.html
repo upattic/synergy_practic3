@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+    <style>
+        label,
+        textarea,
+        input {
+            display: block;
+        }
+        div.actions {
+            padding: 10px;
+        }
+
+        textarea,
+        input {
+            width: 700px;
+            max-width: 100%;
+        }
+    </style>
+    <title>Крипто текст</title>
+</head>
+<body>
+<h1>Шифрование текста с помощю Web Crypto API AES-GCM</h1>
+
+<label for="message">Текст</label>
+<textarea id="message" rows="20" cols="100" placeholder="Введите текст для шифрования или зашифрованную строку"></textarea>
+<br>
+<label for="password">Секретный ключ</label>
+<input id="password" type="password" placeholder="Введите ключ" autocomplete="off"/>
+
+
+<div class="actions">
+    <button id="encryptBtn">Зашифровать</button>
+    <button id="decryptBtn" class="secondary">Расшифровать</button>
+    <button id="clearBtn" class="ghost">Очистить</button>
+</div>
+<br>
+
+<label for="result">Результат</label>
+<textarea id="result" rows="20" cols="100" readonly placeholder="Здесь появится результат"></textarea>
+
+<div class="actions">
+    <button id="copyBtn" class="secondary">Скопировать результат</button>
+</div>
+
+<p id="status" class="status"></p>
+
+
+</body>
+<script src="app.js"></script>
+</html>
